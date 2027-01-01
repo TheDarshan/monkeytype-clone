@@ -1,0 +1,6 @@
+{
+  "name": "Monkeytype",
+  "description": "A minimalistic, customizable typing test to measure WPM, accuracy, and consistency across time, words, quotes, and custom modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
